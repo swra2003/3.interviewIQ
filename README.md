@@ -134,6 +134,9 @@ Better learning – explained unfamiliar code and concepts while I built.
 Quicker debugging – helped trace errors from the terminal and browser console.
 Consistent quality – suggested cleaner structure, naming, and styling.
 
+<img width="1197" height="800" alt="Screenshot 2026-12-21 002228" src="https://github.com/user-attachments/assets/842af790-ccdb-41d1-b2d3-f169cbe34ff5" />
+
+
 # 9. Specific Tasks Where I Used Code0
 Project scaffolding & setup – Generated the initial React + Vite structure, configured vite.config.js and ESLint, and resolved dependency re-optimization warnings during setup.
 Building the UI – Created the landing page ("Practice Interviews with AI Intelligence"), the "Multiple Interview Modes" cards section, and the Interview Setup form with consistent green-themed styling.
