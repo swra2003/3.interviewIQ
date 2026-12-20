@@ -134,7 +134,17 @@ Better learning – explained unfamiliar code and concepts while I built.
 Quicker debugging – helped trace errors from the terminal and browser console.
 Consistent quality – suggested cleaner structure, naming, and styling.
 
+<img width="1306" height="542" alt="Screenshot 2026-12-21 002044" src="https://github.com/user-attachments/assets/d6f950bb-72e6-4d78-8f0b-373a67230d58" />
+
+<img width="1867" height="966" alt="Screenshot 2026-12-21 001655" src="https://github.com/user-attachments/assets/669b816e-1f66-4f1c-8103-a85ce5ae8926" />
+
+<img width="1076" height="717" alt="Screenshot 2026-12-21 002139" src="https://github.com/user-attachments/assets/43c404ed-d13e-4d9f-81bc-8ddc494e9657" />
+
 <img width="1197" height="800" alt="Screenshot 2026-12-21 002228" src="https://github.com/user-attachments/assets/842af790-ccdb-41d1-b2d3-f169cbe34ff5" />
+<img width="1197" height="800" alt="Screenshot 2026-12-21 002228" src="https://github.com/user-attachments/assets/9c931b49-61ec-4cb9-992f-fb75a568df21" />
+
+
+
 
 
 # 9. Specific Tasks Where I Used Code0
