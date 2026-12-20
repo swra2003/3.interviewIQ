@@ -61,6 +61,16 @@ Git & GitHub – version control
 VS Code with CodeZero (Code0) – AI-assisted development
 GitHub Copilot – inline code assistance
 
+# 💻 Tech Stack:
+• React.js
+• Node.js
+• Express.js
+• MongoDB
+• Firebase Google Authentication
+• Razorpay Integration
+• Framer Motion
+• Render Deployment
+
 # 4. Application Architecture
 ┌──────────────────────────────────────────────────────────┐
 │                      CLIENT (React + Vite)                │
